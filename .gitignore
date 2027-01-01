@@ -1,0 +1,10 @@
+.claude/
+.DS_Store
+__pycache__/
+node_modules/
+.vite/
+dist/
+*.blend
+*.blend1
+preview_*.png
+baked_maps/
